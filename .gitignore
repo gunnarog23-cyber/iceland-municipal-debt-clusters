@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.pytest_cache/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Samband xlsx files: no explicit reuse licence found; re-download with
+# `python -m src.fetch_finance` (URL and sha256 kept in *.source.json)
+data/raw/samband/**/*.xlsx

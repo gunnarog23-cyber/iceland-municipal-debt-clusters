@@ -1,0 +1,58 @@
+{
+  "url": "https://px.hagstofa.is/pxis/api/v1/is/Ibuar/mannfjoldi/3_bakgrunnur/Rikisfang/MAN04208.px",
+  "query": {
+    "query": [
+      {
+        "code": "Sveitarfélag",
+        "selection": {
+          "filter": "all",
+          "values": [
+            "*"
+          ]
+        }
+      },
+      {
+        "code": "Ríkisfang",
+        "selection": {
+          "filter": "all",
+          "values": [
+            "*"
+          ]
+        }
+      },
+      {
+        "code": "Aldur",
+        "selection": {
+          "filter": "all",
+          "values": [
+            "*"
+          ]
+        }
+      },
+      {
+        "code": "Ár",
+        "selection": {
+          "filter": "item",
+          "values": [
+            "2015"
+          ]
+        }
+      },
+      {
+        "code": "Kyn",
+        "selection": {
+          "filter": "item",
+          "values": [
+            "0",
+            "1",
+            "2"
+          ]
+        }
+      }
+    ],
+    "response": {
+      "format": "json-stat2"
+    }
+  },
+  "retrieved_at_utc": "2026-12-07T10:05:56+00:00"
+}

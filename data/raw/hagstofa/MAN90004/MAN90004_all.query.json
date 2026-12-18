@@ -1,0 +1,47 @@
+{
+  "url": "https://px.hagstofa.is/pxis/api/v1/is/Ibuar/mannfjoldi/4_endurskodun/MAN90004.px",
+  "query": {
+    "query": [
+      {
+        "code": "Kyn",
+        "selection": {
+          "filter": "all",
+          "values": [
+            "*"
+          ]
+        }
+      },
+      {
+        "code": "Sveitarfélag",
+        "selection": {
+          "filter": "all",
+          "values": [
+            "*"
+          ]
+        }
+      },
+      {
+        "code": "Búsetustaða",
+        "selection": {
+          "filter": "all",
+          "values": [
+            "*"
+          ]
+        }
+      },
+      {
+        "code": "Ár",
+        "selection": {
+          "filter": "all",
+          "values": [
+            "*"
+          ]
+        }
+      }
+    ],
+    "response": {
+      "format": "json-stat2"
+    }
+  },
+  "retrieved_at_utc": "2026-12-07T10:06:15+00:00"
+}

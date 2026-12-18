@@ -1,0 +1,38 @@
+{
+  "url": "https://px.hagstofa.is/pxis/api/v1/is/Efnahagur/visitolur/1_vnv/1_vnv/VIS01000.px",
+  "query": {
+    "query": [
+      {
+        "code": "Mánuður",
+        "selection": {
+          "filter": "all",
+          "values": [
+            "*"
+          ]
+        }
+      },
+      {
+        "code": "Vísitala",
+        "selection": {
+          "filter": "item",
+          "values": [
+            "CPI"
+          ]
+        }
+      },
+      {
+        "code": "Liður",
+        "selection": {
+          "filter": "item",
+          "values": [
+            "index"
+          ]
+        }
+      }
+    ],
+    "response": {
+      "format": "json-stat2"
+    }
+  },
+  "retrieved_at_utc": "2026-12-07T12:12:57+00:00"
+}
